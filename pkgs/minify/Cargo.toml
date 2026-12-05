@@ -9,6 +9,6 @@ publish = false
 [dependencies]
 anyhow = "1.0.104"
 clap = { version = "4.6.9", features = ["derive"] }
-swc_core = { version = "85.0.0", features = ["ecma_minifier", "ecma_parser", "ecma_codegen", "ecma_transforms", "common", "ecma_ast"] }
+swc_core = { version = "86.0.0", features = ["ecma_minifier", "ecma_parser", "ecma_codegen", "ecma_transforms", "common", "ecma_ast"] }
 
 [workspace]
