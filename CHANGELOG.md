@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.11](https://github.com/0xeae3f7c0/mono/compare/v0.6.10...v0.6.11) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate walkdir to v3 ([#472](https://github.com/0xeae3f7c0/mono/issues/472)) ([1177383](https://github.com/0xeae3f7c0/mono/commit/1177383cc66ada0d1ccf8311cdf4444aca17bfaa))
+
 ## [0.6.10](https://github.com/0xeae3f7c0/mono/compare/v0.6.9...v0.6.10) (2026-12-07)
 
 
