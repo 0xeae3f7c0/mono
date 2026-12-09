@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.12](https://github.com/0xeae3f7c0/mono/compare/v0.6.11...v0.6.12) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate serde to v1.0.230 ([#479](https://github.com/0xeae3f7c0/mono/issues/479)) ([7dccd5d](https://github.com/0xeae3f7c0/mono/commit/7dccd5d6587b209f6b5c80281a75720a3ed9535f))
+* **deps:** update rust crate walkdir to v3.1.0 ([#482](https://github.com/0xeae3f7c0/mono/issues/482)) ([cc6b7dc](https://github.com/0xeae3f7c0/mono/commit/cc6b7dc3b2e874d9387b16709b4491ba810649cc))
+
 ## [0.6.11](https://github.com/0xeae3f7c0/mono/compare/v0.6.10...v0.6.11) (2026-12-08)
 
 
