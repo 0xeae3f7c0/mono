@@ -4,7 +4,7 @@ module commit/pkgs/services
 go 1.27.4
 
 require (
-	github.com/moby/moby/api v1.57.0
+	github.com/moby/moby/api v1.57.1
 	github.com/moby/moby/client v0.6.3
 	github.com/stretchr/testify v1.12.1
 )
