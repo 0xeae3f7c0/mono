@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.14](https://github.com/0xeae3f7c0/mono/compare/v0.6.13...v0.6.14) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update tokio-tracing monorepo ([#559](https://github.com/0xeae3f7c0/mono/issues/559)) ([d8717a6](https://github.com/0xeae3f7c0/mono/commit/d8717a60879440eaa946d06a19f827800d7c6468))
+
 ## [0.6.13](https://github.com/0xeae3f7c0/mono/compare/v0.6.12...v0.6.13) (2026-12-13)
 
 
