@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.16](https://github.com/0xeae3f7c0/mono/compare/v0.6.15...v0.6.16) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate thiserror to v2.0.24 ([#692](https://github.com/0xeae3f7c0/mono/issues/692)) ([8b8f6ce](https://github.com/0xeae3f7c0/mono/commit/8b8f6ce97c0b74f2237f8c514de8754b0a254c3e))
+
 ## [0.6.15](https://github.com/0xeae3f7c0/mono/compare/v0.6.14...v0.6.15) (2026-12-23)
 
 
