@@ -5519,13 +5519,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.8":
-  version: 1.1.8
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.8"
-  checksum: 10c0/23c34b91908ec492cc9f30f2bf64975aabca047d793b619640775d419c7463dbe476ecf5310e9d1a7fc8842c9623510c84899c677254f155e024875869472b7d
-  languageName: node
-  linkType: hard
-
 "@isomorphic-pgp/parser@npm:^0.0.4":
   version: 0.0.4
   resolution: "@isomorphic-pgp/parser@npm:0.0.4"
@@ -14371,15 +14364,6 @@ __metadata:
   dependencies:
     balanced-match: "npm:^1.0.0"
   checksum: 10c0/72e79fbb273a10ec3d01f45a09a4fb08344f1bac88477a1664401cd1b7730887e755a094b012a2487e3007ad73bef5fa54efb25aef389d7f41268cb137b857d8
-  languageName: node
-  linkType: hard
-
-"brace-expansion@npm:^5.0.12":
-  version: 5.0.13
-  resolution: "brace-expansion@npm:5.0.13"
-  dependencies:
-    balanced-match: "npm:^4.0.2"
-  checksum: 10c0/80420a1d567db7fa3214e2d49cd28ff8aa89dbb9a889bf3e449372dd72cdcec5267b451a5ff6fcaec1dd8819a88fb3d682e01c63812a8220881e305852b07f60
   languageName: node
   linkType: hard
 
@@ -23429,17 +23413,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.1, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
-  version: 11.0.21
-  resolution: "minimatch@npm:11.0.21"
-  dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
-    brace-expansion: "npm:^5.0.12"
-  checksum: 10c0/c4a486fc942231a6d7e5de37449db38bcbe850a4a9479ac73485095a303163b0f59494f008e17e8b46bfaa823279add13a430f0f8ad6492def3f8e7e4a48126e
-  languageName: node
-  linkType: hard
-
-"minimatch@npm:^11.0.22":
+"minimatch@npm:^11.0.1, minimatch@npm:^11.0.22, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
   version: 11.0.22
   resolution: "minimatch@npm:11.0.22"
   dependencies:
