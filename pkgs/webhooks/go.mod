@@ -4,7 +4,7 @@ module commit/pkgs/webhooks
 go 1.27.4
 
 require (
-	github.com/gin-contrib/requestid v1.0.11
+	github.com/gin-contrib/requestid v1.0.12
 	github.com/gin-gonic/gin v1.13.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
