@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.18](https://github.com/0xeae3f7c0/mono/compare/v0.6.17...v0.6.18) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate serde_json to v1.0.158 ([#814](https://github.com/0xeae3f7c0/mono/issues/814)) ([3682edc](https://github.com/0xeae3f7c0/mono/commit/3682edce4cb0c9099106fbdf153e122bc1d75fbf))
+* **deps:** update rust crate thiserror to v2.0.28 ([#835](https://github.com/0xeae3f7c0/mono/issues/835)) ([157eeeb](https://github.com/0xeae3f7c0/mono/commit/157eeebc2aeb5f33ae07a8306219c2b097371a54))
+
 ## [0.6.17](https://github.com/0xeae3f7c0/mono/compare/v0.6.16...v0.6.17) (2026-12-28)
 
 
