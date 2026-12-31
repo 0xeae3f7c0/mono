@@ -23413,17 +23413,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.1, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
-  version: 11.0.28
-  resolution: "minimatch@npm:11.0.28"
-  dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
-    brace-expansion: "npm:^5.1.6"
-  checksum: 10c0/5b1e8c8c5452ad1f437a9140a45a91d57ad7252947aff1799ee99b9e998ff0da32c4547a9f1649233c0bc37333472f440f397a5dcb15bf14c3e0f46b01732f6b
-  languageName: node
-  linkType: hard
-
-"minimatch@npm:^11.0.29":
+"minimatch@npm:^11.0.1, minimatch@npm:^11.0.29, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
   version: 11.0.29
   resolution: "minimatch@npm:11.0.29"
   dependencies:
