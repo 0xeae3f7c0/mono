@@ -5512,10 +5512,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.13":
-  version: 1.1.13
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.13"
-  checksum: 10c0/624c1af528535551a41afb877e677a2068e492fb65ed1209479d03bca11141ab7dc7a19fd567d9dc25332cdc142a8ef80dca9dec61c5c6bf8565667c2e758227
+"@isaacs/nonrecursive-glob-match@npm:^1.1.14":
+  version: 1.1.14
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.14"
+  checksum: 10c0/34808cc6563d1768c67ee57347c6dc49cbc62c27d7e436282c33b825ea25e13cccf31eb40b655cae99ed821da43d3d9d05bbb4b247ddeae4ecfb10df73d33aa9
   languageName: node
   linkType: hard
 
@@ -23414,12 +23414,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.1, minimatch@npm:^11.0.29, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
-  version: 11.0.29
-  resolution: "minimatch@npm:11.0.29"
+  version: 11.0.30
+  resolution: "minimatch@npm:11.0.30"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.14"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c0/76a5ee0d0e15c789a74052016c1d8507cab7e5ca0ea1cfab49972fd5ddf3ee60824f3846dfee41e155debb02d15c8b89b1c2e786ca96c762b5e8f0437d077c47
+  checksum: 10c0/c4618190164a5f9c1286ce41ac41eaf0ba109a4e870d7ffe79f0e3dbb95c3cdb12edd2ce766bd105422c6436b82a3286328d90c05a2d594770be1baf56b5045c
   languageName: node
   linkType: hard
 
