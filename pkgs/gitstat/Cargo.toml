@@ -8,6 +8,6 @@ publish = false
 
 [dependencies]
 anyhow = "1.0.104"
-gix = "0.91.0"
+gix = "0.92.0"
 
 [workspace]
